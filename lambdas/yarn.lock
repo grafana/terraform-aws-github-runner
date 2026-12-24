@@ -6385,11 +6385,11 @@ __metadata:
   linkType: hard
 
 "cron-parser@npm:^5.4.0":
-  version: 5.4.0
-  resolution: "cron-parser@npm:5.4.0"
+  version: 5.12.0
+  resolution: "cron-parser@npm:5.12.0"
   dependencies:
-    luxon: "npm:^3.7.1"
-  checksum: 10c0/665a78e62468e0fccf5e33723bff501b672d42c891c08ae084130bf459212451e6942d3d02a78c3b32ab89c87de3fcbd37c18ae7c291d378d946ce38a937bcbd
+    luxon: "npm:^3.7.2"
+  checksum: 10c0/022c58abc4ec7f95a8cab539dcc530e92a63961031aa8afc8ede6643ec9f0aa45e5eeeb62ea05b95d54532ea177dc97d29da990f54d85a5f85e440707c0fc01c
   languageName: node
   linkType: hard
 
@@ -8269,10 +8269,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"luxon@npm:^3.7.1":
-  version: 3.7.1
-  resolution: "luxon@npm:3.7.1"
-  checksum: 10c0/f83bc23a4c09da9111bc2510d2f5346e1ced4938379ebff13e308fece2ea852eb6e8b9ed8053b8d82e0fce05d5dd46e4cd64d8831ca04cfe32c0954b6f087258
+"luxon@npm:^3.7.2":
+  version: 3.7.2
+  resolution: "luxon@npm:3.7.2"
+  checksum: 10c0/ed8f0f637826c08c343a29dd478b00628be93bba6f068417b1d8896b61cb61c6deacbe1df1e057dbd9298334044afa150f9aaabbeb3181418ac8520acfdc2ae2
   languageName: node
   linkType: hard
 
